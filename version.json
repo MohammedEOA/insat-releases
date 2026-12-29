@@ -1,8 +1,8 @@
 {
- "code": 40,
- "name": "0.40",
- "notes": "الإشعار داخل المسجد يوضح أن الهزاز مؤقت ويعود وحده بعد خروجك",
- "file": "insat-40.apk",
- "size": 19473678,
- "sha256": "5f2c5957ee8a3ef613a2f9045c9553fc3d6635dab1e3e4c69df92212becfdcba"
+ "code": 41,
+ "name": "0.41",
+ "notes": "إشعار أبسط داخل المسجد دون اسم المسجد",
+ "file": "insat-41.apk",
+ "size": 19473566,
+ "sha256": "b448f2d50073dc1912fca2da5fa9e0ff6dd8d034206bfdec148fb2e3faa4f27c"
 }
