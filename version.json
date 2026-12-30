@@ -1,8 +1,8 @@
 {
- "code": 41,
- "name": "0.41",
- "notes": "إشعار أبسط داخل المسجد دون اسم المسجد",
- "file": "insat-41.apk",
- "size": 19473566,
- "sha256": "b448f2d50073dc1912fca2da5fa9e0ff6dd8d034206bfdec148fb2e3faa4f27c"
+ "code": 42,
+ "name": "0.42",
+ "notes": "صور أقمار صناعية أحدث من Esri",
+ "file": "insat-42.apk",
+ "size": 19474154,
+ "sha256": "e0b47e55c0cd850657df96ada3521ba6c6683ed0d2389e1291e96ce20320b503"
 }
